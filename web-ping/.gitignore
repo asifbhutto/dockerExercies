@@ -1,0 +1,16 @@
+# Build artifacts
+bin/
+target/
+
+# Eclipse metadata and settings
+.metadata/
+.settings/
+.recommenders/
+
+# Eclipse project files (now strictly ignored)
+.project
+.classpath
+
+# Logs and temp files
+*.log
+tmp/
